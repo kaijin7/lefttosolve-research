@@ -1,0 +1,18 @@
+[
+  {
+    "index": 5,
+    "J": 959,
+    "status": "excluded",
+    "infos": 84,
+    "nodes": 18484,
+    "tries": 29633850
+  },
+  {
+    "index": 7,
+    "J": 959,
+    "status": "excluded",
+    "infos": 84,
+    "nodes": 18574,
+    "tries": 29849634
+  }
+]

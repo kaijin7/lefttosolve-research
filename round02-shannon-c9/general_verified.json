@@ -1,0 +1,97 @@
+{
+  "support": [
+    {
+      "support": 1,
+      "characters_checked": 9,
+      "upper": 4,
+      "bound": "2250000000000000/516044176955557",
+      "min_fourier_lower": "250111512251846636641/250000000000000000000000000"
+    },
+    {
+      "support": 2,
+      "characters_checked": 27,
+      "upper": 6,
+      "bound": "1350000000000000/218004310995521",
+      "min_fourier_lower": "249824256831070344673/250000000000000000000000000"
+    },
+    {
+      "support": 3,
+      "characters_checked": 81,
+      "upper": 9,
+      "bound": "10125000000000000/1124998999000001",
+      "min_fourier_lower": "62021543225284253173/62500000000000000000000000"
+    },
+    {
+      "support": 4,
+      "characters_checked": 243,
+      "upper": 12,
+      "bound": "121500000000000000/9620077326913553",
+      "min_fourier_lower": "248619829967558412613/250000000000000000000000000"
+    },
+    {
+      "support": 5,
+      "characters_checked": 729,
+      "upper": 17,
+      "bound": "364500000000000000/20278022918957303",
+      "min_fourier_lower": "488812964862537324509/500000000000000000000000000"
+    },
+    {
+      "support": 6,
+      "characters_checked": 2187,
+      "upper": 25,
+      "bound": "1093500000000000000/43440484398472661",
+      "min_fourier_lower": "863000137/1000000000000000"
+    },
+    {
+      "support": 7,
+      "characters_checked": 6561,
+      "upper": 35,
+      "bound": "820125000000000000/23091700696276337",
+      "min_fourier_lower": "378684200644761671159/500000000000000000000000000"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension": 1,
+      "hyperplanes": 1,
+      "code_upper": 4,
+      "target": 5
+    },
+    {
+      "dimension": 2,
+      "hyperplanes": 4,
+      "code_upper": 18,
+      "target": 19
+    },
+    {
+      "dimension": 3,
+      "hyperplanes": 13,
+      "code_upper": 81,
+      "target": 82
+    },
+    {
+      "dimension": 4,
+      "hyperplanes": 40,
+      "code_upper": 324,
+      "target": 351
+    },
+    {
+      "dimension": 5,
+      "hyperplanes": 121,
+      "code_upper": 1377,
+      "target": 1517
+    },
+    {
+      "dimension": 6,
+      "hyperplanes": 364,
+      "code_upper": 6075,
+      "target": 6562
+    },
+    {
+      "dimension": 7,
+      "hyperplanes": 1093,
+      "code_upper": 25515,
+      "target": 28388
+    }
+  ]
+}

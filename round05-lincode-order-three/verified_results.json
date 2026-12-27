@@ -1,0 +1,10 @@
+{
+  "LP_duals": 6,
+  "raw_fixed_cases": 7200,
+  "normalized_fixed_cases": 107,
+  "verified_exclusions": {
+    "bad7": 68,
+    "fail8": 31,
+    "survives": 8
+  }
+}

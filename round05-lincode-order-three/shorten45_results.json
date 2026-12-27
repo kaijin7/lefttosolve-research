@@ -1,0 +1,309 @@
+{
+  "calls": 36,
+  "elapsed": 45002,
+  "records": [
+    {
+      "index": 0,
+      "tests": [
+        {
+          "J": 2046,
+          "d": 4,
+          "status": "unknown",
+          "infos": 19,
+          "nodes": 20493,
+          "tries": 35389440
+        },
+        {
+          "J": 2045,
+          "d": 4,
+          "status": "unknown",
+          "infos": 45,
+          "nodes": 21030,
+          "tries": 36110336
+        },
+        {
+          "J": 2043,
+          "d": 4,
+          "status": "unknown",
+          "infos": 34,
+          "nodes": 19973,
+          "tries": 35848192
+        },
+        {
+          "J": 2039,
+          "d": 4,
+          "status": "unknown",
+          "infos": 24,
+          "nodes": 20084,
+          "tries": 36241408
+        },
+        {
+          "J": 2031,
+          "d": 4,
+          "status": "unknown",
+          "infos": 30,
+          "nodes": 20258,
+          "tries": 36962304
+        },
+        {
+          "J": 2015,
+          "d": 4,
+          "status": "unknown",
+          "infos": 48,
+          "nodes": 20781,
+          "tries": 36503552
+        },
+        {
+          "J": 1983,
+          "d": 4,
+          "status": "unknown",
+          "infos": 19,
+          "nodes": 21179,
+          "tries": 36962304
+        },
+        {
+          "J": 1919,
+          "d": 4,
+          "status": "unknown",
+          "infos": 33,
+          "nodes": 20292,
+          "tries": 36634624
+        },
+        {
+          "J": 1791,
+          "d": 4,
+          "status": "unknown",
+          "infos": 104,
+          "nodes": 21933,
+          "tries": 35127296
+        },
+        {
+          "J": 1535,
+          "d": 4,
+          "status": "unknown",
+          "infos": 44,
+          "nodes": 20420,
+          "tries": 37421056
+        },
+        {
+          "J": 1023,
+          "d": 4,
+          "status": "unknown",
+          "infos": 39,
+          "nodes": 20847,
+          "tries": 37879808
+        },
+        {
+          "J": 2047,
+          "d": 5,
+          "status": "unknown",
+          "infos": 177,
+          "nodes": 95143,
+          "tries": 160038912
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "tests": [
+        {
+          "J": 2046,
+          "d": 4,
+          "status": "unknown",
+          "infos": 23,
+          "nodes": 20216,
+          "tries": 36306944
+        },
+        {
+          "J": 2045,
+          "d": 4,
+          "status": "unknown",
+          "infos": 32,
+          "nodes": 20302,
+          "tries": 36110336
+        },
+        {
+          "J": 2043,
+          "d": 4,
+          "status": "unknown",
+          "infos": 22,
+          "nodes": 21382,
+          "tries": 37172682
+        },
+        {
+          "J": 2039,
+          "d": 4,
+          "status": "unknown",
+          "infos": 43,
+          "nodes": 20751,
+          "tries": 36306944
+        },
+        {
+          "J": 2031,
+          "d": 4,
+          "status": "unknown",
+          "infos": 47,
+          "nodes": 19107,
+          "tries": 33947648
+        },
+        {
+          "J": 2015,
+          "d": 4,
+          "status": "unknown",
+          "infos": 32,
+          "nodes": 20039,
+          "tries": 35586048
+        },
+        {
+          "J": 1983,
+          "d": 4,
+          "status": "unknown",
+          "infos": 30,
+          "nodes": 20271,
+          "tries": 37158912
+        },
+        {
+          "J": 1919,
+          "d": 4,
+          "status": "unknown",
+          "infos": 22,
+          "nodes": 21282,
+          "tries": 37093376
+        },
+        {
+          "J": 1791,
+          "d": 4,
+          "status": "unknown",
+          "infos": 39,
+          "nodes": 20541,
+          "tries": 37289984
+        },
+        {
+          "J": 1535,
+          "d": 4,
+          "status": "unknown",
+          "infos": 104,
+          "nodes": 21878,
+          "tries": 35061760
+        },
+        {
+          "J": 1023,
+          "d": 4,
+          "status": "unknown",
+          "infos": 45,
+          "nodes": 20304,
+          "tries": 37289984
+        },
+        {
+          "J": 2047,
+          "d": 5,
+          "status": "unknown",
+          "infos": 197,
+          "nodes": 94573,
+          "tries": 159449088
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "tests": [
+        {
+          "J": 2046,
+          "d": 4,
+          "status": "unknown",
+          "infos": 45,
+          "nodes": 20784,
+          "tries": 35979264
+        },
+        {
+          "J": 2045,
+          "d": 4,
+          "status": "unknown",
+          "infos": 33,
+          "nodes": 20283,
+          "tries": 35979264
+        },
+        {
+          "J": 2043,
+          "d": 4,
+          "status": "unknown",
+          "infos": 24,
+          "nodes": 20343,
+          "tries": 36634624
+        },
+        {
+          "J": 2039,
+          "d": 4,
+          "status": "unknown",
+          "infos": 23,
+          "nodes": 21470,
+          "tries": 37355520
+        },
+        {
+          "J": 2031,
+          "d": 4,
+          "status": "unknown",
+          "infos": 31,
+          "nodes": 20179,
+          "tries": 37027840
+        },
+        {
+          "J": 2015,
+          "d": 4,
+          "status": "unknown",
+          "infos": 33,
+          "nodes": 20215,
+          "tries": 36241408
+        },
+        {
+          "J": 1983,
+          "d": 4,
+          "status": "unknown",
+          "infos": 20,
+          "nodes": 20172,
+          "tries": 35258368
+        },
+        {
+          "J": 1919,
+          "d": 4,
+          "status": "unknown",
+          "infos": 48,
+          "nodes": 20924,
+          "tries": 36962304
+        },
+        {
+          "J": 1791,
+          "d": 4,
+          "status": "unknown",
+          "infos": 41,
+          "nodes": 20675,
+          "tries": 37289984
+        },
+        {
+          "J": 1535,
+          "d": 4,
+          "status": "unknown",
+          "infos": 104,
+          "nodes": 21820,
+          "tries": 34930688
+        },
+        {
+          "J": 1023,
+          "d": 4,
+          "status": "unknown",
+          "infos": 45,
+          "nodes": 20403,
+          "tries": 37421056
+        },
+        {
+          "J": 2047,
+          "d": 5,
+          "status": "unknown",
+          "infos": 114,
+          "nodes": 59273,
+          "tries": 104595456
+        }
+      ]
+    }
+  ]
+}

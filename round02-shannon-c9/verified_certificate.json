@@ -1,0 +1,42 @@
+[
+  {
+    "support": 1,
+    "hyperplanes": 5,
+    "characters_checked": 9,
+    "upper": 4,
+    "bound": "2250000000000000/516044176955557",
+    "min_fourier_lower": "250111512251846636641/250000000000000000000000000"
+  },
+  {
+    "support": 2,
+    "hyperplanes": 20,
+    "characters_checked": 27,
+    "upper": 6,
+    "bound": "6750000000000000/1065206653792531",
+    "min_fourier_lower": "99967080018609014311/100000000000000000000000000"
+  },
+  {
+    "support": 3,
+    "hyperplanes": 40,
+    "characters_checked": 81,
+    "upper": 9,
+    "bound": "1012500000000000/109938781561121",
+    "min_fourier_lower": "249475351054418470231/250000000000000000000000000"
+  },
+  {
+    "support": 4,
+    "hyperplanes": 40,
+    "characters_checked": 243,
+    "upper": 13,
+    "bound": "30375000000000000/2269331758666097",
+    "min_fourier_lower": "62296329819619384051/62500000000000000000000000"
+  },
+  {
+    "support": 5,
+    "hyperplanes": 16,
+    "characters_checked": 729,
+    "upper": 17,
+    "bound": "364500000000000000/20278022918957303",
+    "min_fourier_lower": "488810935434824754251/500000000000000000000000000"
+  }
+]

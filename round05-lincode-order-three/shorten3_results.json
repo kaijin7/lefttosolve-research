@@ -1,0 +1,8966 @@
+{
+  "total": 334,
+  "elapsed": 2043,
+  "records": [
+    {
+      "index": 0,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          13,
+          23
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          260,
+          295,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1727,
+          "score": 88,
+          "status": "possible",
+          "infos": 2,
+          "pairs": 576,
+          "triples": 420683,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            2,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1105,
+            1445,
+            1944
+          ]
+        },
+        {
+          "J": 1759,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 279,
+          "triples": 270672,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            297,
+            1948
+          ]
+        },
+        {
+          "J": 1789,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 89,
+          "triples": 128669,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            1593,
+            1880
+          ]
+        },
+        {
+          "J": 1790,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 202,
+          "triples": 293513,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            1594,
+            2008
+          ]
+        },
+        {
+          "J": 1951,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 277,
+          "triples": 268692,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            1122,
+            1756
+          ]
+        },
+        {
+          "J": 2044,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 17927,
+          "info": [
+            4,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1354,
+            1982
+          ]
+        },
+        {
+          "J": 767,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 309,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "rows": [
+            1045,
+            1362,
+            1735
+          ]
+        },
+        {
+          "J": 1279,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 16,
+          "triples": 22196,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rows": [
+            1109,
+            1447,
+            1758
+          ]
+        },
+        {
+          "J": 1663,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2715,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1380,
+            1195
+          ]
+        },
+        {
+          "J": 1775,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 247,
+          "triples": 299277,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            361,
+            1487
+          ]
+        },
+        {
+          "J": 1783,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1895,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            1669,
+            1979
+          ]
+        },
+        {
+          "J": 1787,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1867,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            1669,
+            1943
+          ]
+        },
+        {
+          "J": 511,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 22,
+          "triples": 25829,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rows": [
+            1109,
+            1459,
+            1918
+          ]
+        },
+        {
+          "J": 1903,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 120,
+          "triples": 87110,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1384,
+            1650
+          ]
+        },
+        {
+          "J": 1981,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 430,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1959
+          ]
+        },
+        {
+          "J": 1982,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 91,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1317
+          ]
+        },
+        {
+          "J": 2014,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2774,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1113,
+            1528
+          ]
+        },
+        {
+          "J": 2035,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3087,
+          "info": [
+            1,
+            2,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            361,
+            1615
+          ]
+        },
+        {
+          "J": 991,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 90,
+          "triples": 173396,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            1457,
+            1387
+          ]
+        },
+        {
+          "J": 1021,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 414,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1746,
+            1916
+          ]
+        },
+        {
+          "J": 1503,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 369,
+          "triples": 626379,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1364,
+            409,
+            1611
+          ]
+        },
+        {
+          "J": 1533,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 17,
+          "triples": 19788,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1656,
+            1958
+          ]
+        },
+        {
+          "J": 1887,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 395,
+          "triples": 670604,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            1441,
+            1562
+          ]
+        },
+        {
+          "J": 1999,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 6,
+          "triples": 10091,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            366,
+            1691
+          ]
+        },
+        {
+          "J": 2037,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 8938,
+          "info": [
+            1,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            366,
+            1636
+          ]
+        },
+        {
+          "J": 2041,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3243,
+          "info": [
+            1,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            358,
+            1863
+          ]
+        },
+        {
+          "J": 959,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1290,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1045,
+            338,
+            1451
+          ]
+        },
+        {
+          "J": 1007,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 45,
+          "triples": 85913,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            1458,
+            1384
+          ]
+        },
+        {
+          "J": 1015,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 319,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1554,
+            1940
+          ]
+        },
+        {
+          "J": 1022,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 463,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1297,
+            1620,
+            1981
+          ]
+        },
+        {
+          "J": 1407,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 254,
+          "triples": 389672,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            1384,
+            1690
+          ]
+        },
+        {
+          "J": 1471,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 187,
+          "triples": 331887,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1365,
+            354,
+            1823
+          ]
+        },
+        {
+          "J": 1531,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 4,
+          "triples": 3957,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1616,
+            1894
+          ]
+        },
+        {
+          "J": 1534,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1565,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1609,
+            1960
+          ]
+        },
+        {
+          "J": 1855,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 89,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1362,
+            1256
+          ]
+        },
+        {
+          "J": 1917,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 5,
+          "triples": 7368,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1323,
+            1753
+          ]
+        },
+        {
+          "J": 1967,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 14,
+          "triples": 19249,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1435,
+            1393
+          ]
+        },
+        {
+          "J": 2011,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 7764,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1387,
+            1894
+          ]
+        },
+        {
+          "J": 2038,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2974,
+          "info": [
+            2,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1133,
+            1417
+          ]
+        },
+        {
+          "J": 2042,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 33,
+          "triples": 46845,
+          "info": [
+            2,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1317,
+            1635
+          ]
+        },
+        {
+          "J": 895,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 145,
+          "triples": 210096,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "rows": [
+            1045,
+            1348,
+            1435
+          ]
+        },
+        {
+          "J": 1019,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 386,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1554,
+            1886
+          ]
+        },
+        {
+          "J": 1519,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 417,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            326,
+            1446
+          ]
+        },
+        {
+          "J": 1527,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3495,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1615,
+            1939
+          ]
+        },
+        {
+          "J": 2023,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3981,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            361,
+            1772
+          ]
+        },
+        {
+          "J": 1918,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 337,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1093,
+            1321
+          ]
+        },
+        {
+          "J": 1975,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 393,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1129,
+            1979
+          ]
+        },
+        {
+          "J": 1979,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 9,
+          "triples": 10761,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1323,
+            1894
+          ]
+        },
+        {
+          "J": 2030,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 415,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1115,
+            1317
+          ]
+        },
+        {
+          "J": 1911,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 15699,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1318,
+            1515
+          ]
+        },
+        {
+          "J": 2027,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3686,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            361,
+            1752
+          ]
+        },
+        {
+          "J": 2013,
+          "score": 99,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1740,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1115,
+            1977
+          ]
+        },
+        {
+          "J": 2007,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 9022,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1387,
+            1177
+          ]
+        },
+        {
+          "J": 2029,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 8,
+          "triples": 11126,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            367,
+            1174
+          ]
+        },
+        {
+          "J": 1915,
+          "score": 104,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 20771,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1318,
+            1371
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          13,
+          26
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          260,
+          295,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1407,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 192,
+          "triples": 139300,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            1364,
+            1765,
+            1245
+          ]
+        },
+        {
+          "J": 1519,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 1986,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1105,
+            1380,
+            427
+          ]
+        },
+        {
+          "J": 1527,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 61,
+          "triples": 73292,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1618,
+            2030
+          ]
+        },
+        {
+          "J": 1531,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 61,
+          "triples": 73274,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1618,
+            2006
+          ]
+        },
+        {
+          "J": 1903,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 6116,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1428,
+            1394
+          ]
+        },
+        {
+          "J": 2035,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 11,
+          "triples": 14835,
+          "info": [
+            1,
+            2,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1131,
+            1711
+          ]
+        },
+        {
+          "J": 511,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 22,
+          "triples": 25829,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rows": [
+            1109,
+            1459,
+            1918
+          ]
+        },
+        {
+          "J": 1279,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 124,
+          "triples": 149699,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rows": [
+            1301,
+            1615,
+            1702
+          ]
+        },
+        {
+          "J": 1471,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 4,
+          "triples": 3076,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            1422,
+            1524
+          ]
+        },
+        {
+          "J": 1503,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 187,
+          "triples": 135638,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1432,
+            430
+          ]
+        },
+        {
+          "J": 1533,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2831,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1614,
+            2042
+          ]
+        },
+        {
+          "J": 1534,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1574,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1750,
+            1970
+          ]
+        },
+        {
+          "J": 767,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 327,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "rows": [
+            1045,
+            1362,
+            1735
+          ]
+        },
+        {
+          "J": 1911,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 491,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            353,
+            1960
+          ]
+        },
+        {
+          "J": 1915,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 328,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            353,
+            1305
+          ]
+        },
+        {
+          "J": 1951,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 202,
+          "triples": 260501,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            1206,
+            282
+          ]
+        },
+        {
+          "J": 2027,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 8264,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1114,
+            338
+          ]
+        },
+        {
+          "J": 2044,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 28,
+          "triples": 39462,
+          "info": [
+            4,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            347,
+            1459
+          ]
+        },
+        {
+          "J": 1007,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 41,
+          "triples": 78137,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            1458,
+            1384
+          ]
+        },
+        {
+          "J": 1015,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 319,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1554,
+            1940
+          ]
+        },
+        {
+          "J": 1775,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 141,
+          "triples": 238527,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            413,
+            1516
+          ]
+        },
+        {
+          "J": 1783,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 312,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1285,
+            1624,
+            1894
+          ]
+        },
+        {
+          "J": 1967,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 67,
+          "triples": 112789,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            86,
+            1700
+          ]
+        },
+        {
+          "J": 1999,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 551,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1045,
+            342,
+            1938
+          ]
+        },
+        {
+          "J": 2037,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 351,
+          "info": [
+            1,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            346,
+            1891
+          ]
+        },
+        {
+          "J": 2038,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 31,
+          "triples": 43904,
+          "info": [
+            2,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1306,
+            1606
+          ]
+        },
+        {
+          "J": 895,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 145,
+          "triples": 210096,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "rows": [
+            1045,
+            1348,
+            1435
+          ]
+        },
+        {
+          "J": 991,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 15,
+          "triples": 28672,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            341,
+            1324,
+            1229
+          ]
+        },
+        {
+          "J": 1019,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 386,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1554,
+            1886
+          ]
+        },
+        {
+          "J": 1021,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 414,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1746,
+            1916
+          ]
+        },
+        {
+          "J": 1663,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 405,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1346,
+            1433
+          ]
+        },
+        {
+          "J": 1727,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 325,
+          "triples": 499040,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1300,
+            1637,
+            1742
+          ]
+        },
+        {
+          "J": 1787,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 2027,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1285,
+            1625,
+            2016
+          ]
+        },
+        {
+          "J": 1790,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 392,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            1565,
+            1888
+          ]
+        },
+        {
+          "J": 1855,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 401,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1370,
+            1787
+          ]
+        },
+        {
+          "J": 1887,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 34,
+          "triples": 64646,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1387,
+            1614
+          ]
+        },
+        {
+          "J": 2007,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 487,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1700
+          ]
+        },
+        {
+          "J": 2029,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 571,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            346,
+            1879
+          ]
+        },
+        {
+          "J": 2041,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 213,
+          "info": [
+            1,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            338,
+            1660
+          ]
+        },
+        {
+          "J": 2042,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 79,
+          "triples": 113795,
+          "info": [
+            2,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            337,
+            1432
+          ]
+        },
+        {
+          "J": 959,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1398,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1045,
+            338,
+            1451
+          ]
+        },
+        {
+          "J": 1022,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 463,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1297,
+            1620,
+            1981
+          ]
+        },
+        {
+          "J": 1759,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 48,
+          "triples": 72982,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1447,
+            1937
+          ]
+        },
+        {
+          "J": 1789,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 415,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1285,
+            1620,
+            1917
+          ]
+        },
+        {
+          "J": 1982,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 36,
+          "triples": 45719,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1423,
+            1822
+          ]
+        },
+        {
+          "J": 1917,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 4105,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1323,
+            2013
+          ]
+        },
+        {
+          "J": 1918,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 269,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1302,
+            1150
+          ]
+        },
+        {
+          "J": 1979,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 25,
+          "triples": 31283,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1306,
+            1470
+          ]
+        },
+        {
+          "J": 2011,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1915,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1135,
+            1377
+          ]
+        },
+        {
+          "J": 1981,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 170,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1110,
+            1458
+          ]
+        },
+        {
+          "J": 2014,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 288,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1425,
+            1199
+          ]
+        },
+        {
+          "J": 2023,
+          "score": 99,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 313,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            361,
+            1261
+          ]
+        },
+        {
+          "J": 1975,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 355,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1114,
+            1737
+          ]
+        },
+        {
+          "J": 2030,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 393,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1126,
+            1455
+          ]
+        },
+        {
+          "J": 2013,
+          "score": 104,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 337,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1362,
+            1316
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          14,
+          21
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          260,
+          295,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1407,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 59,
+          "triples": 84972,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            341,
+            1444,
+            1911
+          ]
+        },
+        {
+          "J": 1471,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 356,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            338,
+            1688
+          ]
+        },
+        {
+          "J": 1527,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 204,
+          "triples": 296395,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1365,
+            1649,
+            1972
+          ]
+        },
+        {
+          "J": 1534,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 62,
+          "triples": 74432,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1361,
+            1684,
+            1899
+          ]
+        },
+        {
+          "J": 1855,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 361,
+          "triples": 525346,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            1432,
+            2021
+          ]
+        },
+        {
+          "J": 2038,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 230,
+          "triples": 334304,
+          "info": [
+            2,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1384,
+            1973
+          ]
+        },
+        {
+          "J": 511,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 235,
+          "triples": 284562,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rows": [
+            1365,
+            1554,
+            1767
+          ]
+        },
+        {
+          "J": 1279,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 199,
+          "triples": 304967,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rows": [
+            1365,
+            1179,
+            1574
+          ]
+        },
+        {
+          "J": 1503,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 16,
+          "triples": 27329,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            341,
+            1432,
+            1866
+          ]
+        },
+        {
+          "J": 1519,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 43,
+          "triples": 82022,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            1458,
+            1384
+          ]
+        },
+        {
+          "J": 1531,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 8,
+          "triples": 8865,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1619,
+            1974
+          ]
+        },
+        {
+          "J": 1533,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1497,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1691,
+            1831
+          ]
+        },
+        {
+          "J": 767,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 14922,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "rows": [
+            1109,
+            1446,
+            1935
+          ]
+        },
+        {
+          "J": 1911,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 5,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1109,
+            1306
+          ]
+        },
+        {
+          "J": 1975,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2796,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1451,
+            1580
+          ]
+        },
+        {
+          "J": 1982,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 331,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1110,
+            1741
+          ]
+        },
+        {
+          "J": 1999,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 23,
+          "triples": 45023,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1385,
+            1787
+          ]
+        },
+        {
+          "J": 2041,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 17927,
+          "info": [
+            1,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1368,
+            1982
+          ]
+        },
+        {
+          "J": 895,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 83,
+          "triples": 99869,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            366,
+            1690
+          ]
+        },
+        {
+          "J": 1022,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 364,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1301,
+            1618,
+            1977
+          ]
+        },
+        {
+          "J": 1663,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 38,
+          "triples": 63198,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1446,
+            1135
+          ]
+        },
+        {
+          "J": 1790,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 348,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1608,
+            1947
+          ]
+        },
+        {
+          "J": 1887,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 405,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1421,
+            1703
+          ]
+        },
+        {
+          "J": 1903,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 374,
+          "triples": 634542,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            1445,
+            1259
+          ]
+        },
+        {
+          "J": 2042,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 21,
+          "triples": 29432,
+          "info": [
+            2,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1378,
+            1734
+          ]
+        },
+        {
+          "J": 2044,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 90,
+          "info": [
+            4,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1125,
+            1452
+          ]
+        },
+        {
+          "J": 959,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 21,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            338,
+            1387
+          ]
+        },
+        {
+          "J": 991,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 61,
+          "triples": 102706,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1105,
+            342,
+            1908
+          ]
+        },
+        {
+          "J": 1015,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 324,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1601,
+            1945
+          ]
+        },
+        {
+          "J": 1021,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 361,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1617,
+            1973
+          ]
+        },
+        {
+          "J": 1727,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 8,
+          "triples": 10361,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1422,
+            1387
+          ]
+        },
+        {
+          "J": 1775,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 201,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1110,
+            1500
+          ]
+        },
+        {
+          "J": 1783,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 507,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1297,
+            1620,
+            2041
+          ]
+        },
+        {
+          "J": 1787,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 306,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1297,
+            1620,
+            1871
+          ]
+        },
+        {
+          "J": 1917,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 653,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1305,
+            1738
+          ]
+        },
+        {
+          "J": 1951,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 197,
+          "triples": 269903,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            412,
+            1062
+          ]
+        },
+        {
+          "J": 1967,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 391,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            338,
+            1501
+          ]
+        },
+        {
+          "J": 2014,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 575,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1125,
+            1870
+          ]
+        },
+        {
+          "J": 2035,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 82,
+          "info": [
+            1,
+            2,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1113,
+            1444
+          ]
+        },
+        {
+          "J": 2037,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 79,
+          "info": [
+            1,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1114,
+            1441
+          ]
+        },
+        {
+          "J": 1007,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 272,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1105,
+            326,
+            1387
+          ]
+        },
+        {
+          "J": 1019,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 355,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1601,
+            1965
+          ]
+        },
+        {
+          "J": 1759,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 10127,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1431,
+            1528
+          ]
+        },
+        {
+          "J": 1789,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 315,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1297,
+            1604,
+            1887
+          ]
+        },
+        {
+          "J": 2027,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 341,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1113,
+            1717
+          ]
+        },
+        {
+          "J": 1979,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 2082,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1447,
+            1815
+          ]
+        },
+        {
+          "J": 1981,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 467,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1934
+          ]
+        },
+        {
+          "J": 2007,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 341,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1110,
+            1326
+          ]
+        },
+        {
+          "J": 2023,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 337,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1113,
+            1313
+          ]
+        },
+        {
+          "J": 2011,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 342,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1110,
+            1462
+          ]
+        },
+        {
+          "J": 2029,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 20426,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1297,
+            1130
+          ]
+        },
+        {
+          "J": 1918,
+          "score": 99,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 273,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1318,
+            1175
+          ]
+        },
+        {
+          "J": 1915,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 653,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1109,
+            1738
+          ]
+        },
+        {
+          "J": 2030,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 237,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1126,
+            1529
+          ]
+        },
+        {
+          "J": 2013,
+          "score": 104,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 2308,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1905
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          14,
+          27
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          260,
+          295,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1759,
+          "score": 88,
+          "status": "possible",
+          "infos": 2,
+          "pairs": 367,
+          "triples": 712087,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            2,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            1177,
+            1716
+          ]
+        },
+        {
+          "J": 1775,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 277,
+          "triples": 357715,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            1753,
+            1077
+          ]
+        },
+        {
+          "J": 1787,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 11,
+          "triples": 14979,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1645,
+            1927
+          ]
+        },
+        {
+          "J": 1789,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1812,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1629,
+            1863
+          ]
+        },
+        {
+          "J": 1999,
+          "score": 88,
+          "status": "possible",
+          "infos": 2,
+          "pairs": 417,
+          "triples": 809272,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            2,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            1634,
+            1956
+          ]
+        },
+        {
+          "J": 2041,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 20,
+          "triples": 28167,
+          "info": [
+            1,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1122,
+            2025
+          ]
+        },
+        {
+          "J": 767,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 14922,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "rows": [
+            1109,
+            1446,
+            1935
+          ]
+        },
+        {
+          "J": 1279,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 129,
+          "triples": 196994,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rows": [
+            1301,
+            1615,
+            1106
+          ]
+        },
+        {
+          "J": 1663,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 714,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1884
+          ]
+        },
+        {
+          "J": 1727,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 146,
+          "triples": 211708,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1432,
+            1701
+          ]
+        },
+        {
+          "J": 1783,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 7619,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1628,
+            1914
+          ]
+        },
+        {
+          "J": 1790,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3254,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            1755,
+            1834
+          ]
+        },
+        {
+          "J": 511,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 22,
+          "triples": 25829,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rows": [
+            1109,
+            1459,
+            1918
+          ]
+        },
+        {
+          "J": 1855,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 6,
+          "triples": 9171,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1326,
+            1526
+          ]
+        },
+        {
+          "J": 2011,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 551,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1830
+          ]
+        },
+        {
+          "J": 2027,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 174,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1113,
+            1465
+          ]
+        },
+        {
+          "J": 2029,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 214,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1426,
+            1533
+          ]
+        },
+        {
+          "J": 2038,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 55,
+          "triples": 79038,
+          "info": [
+            2,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1354,
+            1772
+          ]
+        },
+        {
+          "J": 991,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 63,
+          "triples": 105862,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            365,
+            1444
+          ]
+        },
+        {
+          "J": 1021,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 361,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1617,
+            1973
+          ]
+        },
+        {
+          "J": 1503,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 183,
+          "triples": 309973,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1361,
+            1588,
+            1447
+          ]
+        },
+        {
+          "J": 1533,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3496,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1635,
+            1924
+          ]
+        },
+        {
+          "J": 1887,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 11,
+          "triples": 17497,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1421,
+            1700
+          ]
+        },
+        {
+          "J": 1951,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 88,
+          "triples": 148121,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            364,
+            1470
+          ]
+        },
+        {
+          "J": 2037,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 37,
+          "triples": 52653,
+          "info": [
+            1,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            347,
+            1607
+          ]
+        },
+        {
+          "J": 2044,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 10,
+          "triples": 13204,
+          "info": [
+            4,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1133,
+            1444
+          ]
+        },
+        {
+          "J": 895,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 83,
+          "triples": 99869,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            366,
+            1690
+          ]
+        },
+        {
+          "J": 1007,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 5,
+          "triples": 6193,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            365,
+            1514
+          ]
+        },
+        {
+          "J": 1019,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 355,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1601,
+            1965
+          ]
+        },
+        {
+          "J": 1022,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 364,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1301,
+            1618,
+            1977
+          ]
+        },
+        {
+          "J": 1471,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 19,
+          "triples": 27785,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            1421,
+            1298
+          ]
+        },
+        {
+          "J": 1519,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 333,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            325,
+            1447
+          ]
+        },
+        {
+          "J": 1527,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 5,
+          "triples": 5222,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1618,
+            1990
+          ]
+        },
+        {
+          "J": 1531,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 460,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1606,
+            1978
+          ]
+        },
+        {
+          "J": 1903,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 19,
+          "triples": 29601,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1385,
+            1910
+          ]
+        },
+        {
+          "J": 1967,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 175,
+          "triples": 268210,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            86,
+            1636
+          ]
+        },
+        {
+          "J": 1981,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 37,
+          "triples": 47042,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1388,
+            1970
+          ]
+        },
+        {
+          "J": 2007,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 350,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1342
+          ]
+        },
+        {
+          "J": 2035,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 17,
+          "triples": 23758,
+          "info": [
+            1,
+            2,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1362,
+            1981
+          ]
+        },
+        {
+          "J": 2042,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 72,
+          "info": [
+            2,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1121,
+            1433
+          ]
+        },
+        {
+          "J": 959,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 21,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            338,
+            1387
+          ]
+        },
+        {
+          "J": 1015,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 324,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1601,
+            1945
+          ]
+        },
+        {
+          "J": 1407,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 170,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1406
+          ]
+        },
+        {
+          "J": 1534,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1964,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1297,
+            1607,
+            1941
+          ]
+        },
+        {
+          "J": 1918,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 4062,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1318,
+            1939
+          ]
+        },
+        {
+          "J": 1915,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 330,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1105,
+            1307
+          ]
+        },
+        {
+          "J": 1979,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 42,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1115,
+            1323
+          ]
+        },
+        {
+          "J": 2023,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 448,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1113,
+            1652
+          ]
+        },
+        {
+          "J": 2030,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2621,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1444,
+            1142
+          ]
+        },
+        {
+          "J": 1911,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 14,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1105,
+            1322
+          ]
+        },
+        {
+          "J": 1982,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 15,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1350,
+            1196
+          ]
+        },
+        {
+          "J": 2013,
+          "score": 99,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3356,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1129,
+            1566
+          ]
+        },
+        {
+          "J": 1917,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 5,
+          "triples": 7275,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1353,
+            1575
+          ]
+        },
+        {
+          "J": 2014,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 251,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1317,
+            1118
+          ]
+        },
+        {
+          "J": 1975,
+          "score": 104,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 364,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1115,
+            1748
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          15,
+          19
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          260,
+          295,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 959,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 243,
+          "triples": 313645,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1365,
+            1656,
+            1161
+          ]
+        },
+        {
+          "J": 1007,
+          "score": 88,
+          "status": "possible",
+          "infos": 2,
+          "pairs": 213,
+          "triples": 412870,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            1385,
+            1956
+          ]
+        },
+        {
+          "J": 1019,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 95,
+          "triples": 137394,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1365,
+            1683,
+            1839
+          ]
+        },
+        {
+          "J": 1022,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 152,
+          "triples": 220501,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1361,
+            1623,
+            1845
+          ]
+        },
+        {
+          "J": 1967,
+          "score": 88,
+          "status": "possible",
+          "infos": 2,
+          "pairs": 395,
+          "triples": 766427,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            2,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            1434,
+            1640
+          ]
+        },
+        {
+          "J": 2042,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3016,
+          "info": [
+            2,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            367,
+            1463
+          ]
+        },
+        {
+          "J": 511,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 16,
+          "triples": 18539,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rows": [
+            1109,
+            1459,
+            1918
+          ]
+        },
+        {
+          "J": 767,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 113,
+          "triples": 172386,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "rows": [
+            1345,
+            1302,
+            1135
+          ]
+        },
+        {
+          "J": 895,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 363,
+          "triples": 528211,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "rows": [
+            1364,
+            1189,
+            1949
+          ]
+        },
+        {
+          "J": 991,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 43,
+          "triples": 85612,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1105,
+            342,
+            1636
+          ]
+        },
+        {
+          "J": 1015,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 39,
+          "triples": 46521,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1349,
+            1619,
+            1974
+          ]
+        },
+        {
+          "J": 1021,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1892,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1301,
+            1631,
+            1976
+          ]
+        },
+        {
+          "J": 1279,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 14,
+          "triples": 15969,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rows": [
+            1045,
+            1382,
+            1631
+          ]
+        },
+        {
+          "J": 1887,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 9,
+          "triples": 14795,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1135,
+            1726
+          ]
+        },
+        {
+          "J": 1979,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1337,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1123,
+            1368
+          ]
+        },
+        {
+          "J": 1982,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2852,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1135,
+            1755
+          ]
+        },
+        {
+          "J": 2027,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 436,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1093,
+            1428,
+            1561
+          ]
+        },
+        {
+          "J": 2037,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 26,
+          "triples": 36819,
+          "info": [
+            1,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1300,
+            361,
+            1910
+          ]
+        },
+        {
+          "J": 1519,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 2089,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            367,
+            1444
+          ]
+        },
+        {
+          "J": 1534,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 7,
+          "triples": 7668,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1652,
+            2019
+          ]
+        },
+        {
+          "J": 1775,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 127,
+          "triples": 214369,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1386,
+            429
+          ]
+        },
+        {
+          "J": 1790,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 363,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1652,
+            1875
+          ]
+        },
+        {
+          "J": 1903,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 38,
+          "triples": 63265,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1108,
+            365,
+            1447
+          ]
+        },
+        {
+          "J": 1999,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 5,
+          "triples": 7118,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1362,
+            1688
+          ]
+        },
+        {
+          "J": 2038,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 25,
+          "triples": 35229,
+          "info": [
+            2,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            1318,
+            1692
+          ]
+        },
+        {
+          "J": 2044,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 93,
+          "info": [
+            4,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1126,
+            1455
+          ]
+        },
+        {
+          "J": 1471,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 43,
+          "triples": 61364,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            1420,
+            1387
+          ]
+        },
+        {
+          "J": 1503,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 55,
+          "triples": 65887,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            341,
+            1444,
+            1405
+          ]
+        },
+        {
+          "J": 1531,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 291,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1300,
+            1601,
+            1894
+          ]
+        },
+        {
+          "J": 1533,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 392,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1300,
+            1605,
+            2034
+          ]
+        },
+        {
+          "J": 1663,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 88,
+          "triples": 134138,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            437,
+            1286
+          ]
+        },
+        {
+          "J": 1727,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 9,
+          "triples": 11512,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1327,
+            2025
+          ]
+        },
+        {
+          "J": 1783,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 4,
+          "triples": 3971,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1630,
+            1912
+          ]
+        },
+        {
+          "J": 1787,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 395,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1618,
+            1909
+          ]
+        },
+        {
+          "J": 1855,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 43,
+          "triples": 64792,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1045,
+            342,
+            1444
+          ]
+        },
+        {
+          "J": 1918,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 16022,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1379,
+            1784
+          ]
+        },
+        {
+          "J": 1951,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 127,
+          "triples": 204536,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1365,
+            361,
+            1464
+          ]
+        },
+        {
+          "J": 2023,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 20,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1093,
+            1428,
+            374
+          ]
+        },
+        {
+          "J": 2035,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 37,
+          "triples": 52927,
+          "info": [
+            1,
+            2,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1300,
+            1113,
+            1997
+          ]
+        },
+        {
+          "J": 2041,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 17781,
+          "info": [
+            1,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1093,
+            1361,
+            1750
+          ]
+        },
+        {
+          "J": 1407,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 91,
+          "triples": 87546,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            1045,
+            342,
+            1447
+          ]
+        },
+        {
+          "J": 1527,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 352,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1300,
+            1601,
+            1975
+          ]
+        },
+        {
+          "J": 1759,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 373,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1110,
+            1385
+          ]
+        },
+        {
+          "J": 1789,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 479,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1644,
+            2011
+          ]
+        },
+        {
+          "J": 2013,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 4088,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            361,
+            1976
+          ]
+        },
+        {
+          "J": 1915,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 79,
+          "triples": 101333,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1108,
+            357,
+            1286
+          ]
+        },
+        {
+          "J": 1975,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 171,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1121,
+            1452
+          ]
+        },
+        {
+          "J": 1981,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 6,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1129,
+            1291
+          ]
+        },
+        {
+          "J": 2011,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3732,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            357,
+            1307
+          ]
+        },
+        {
+          "J": 1917,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1879,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1319,
+            2036
+          ]
+        },
+        {
+          "J": 2007,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 3783,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            357,
+            1510
+          ]
+        },
+        {
+          "J": 2030,
+          "score": 99,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 490,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            346,
+            1673
+          ]
+        },
+        {
+          "J": 2014,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 335,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1419,
+            1318
+          ]
+        },
+        {
+          "J": 2029,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 346,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1093,
+            342,
+            1337
+          ]
+        },
+        {
+          "J": 1911,
+          "score": 104,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 178,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1524
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          15,
+          21
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          276,
+          255,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1982,
+          "score": 76,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2572,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1131,
+            1565
+          ]
+        },
+        {
+          "J": 959,
+          "score": 86,
+          "status": "excluded",
+          "infos": 84,
+          "pairs": 20688,
+          "triples": 27785106
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          0,
+          19,
+          28
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          260,
+          295,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1663,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 583,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1110,
+            2036
+          ]
+        },
+        {
+          "J": 1759,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 269,
+          "triples": 391040,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            409,
+            1694
+          ]
+        },
+        {
+          "J": 1783,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 158,
+          "triples": 229264,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            1749,
+            1869
+          ]
+        },
+        {
+          "J": 1789,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 93,
+          "triples": 112133,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            1609,
+            1974
+          ]
+        },
+        {
+          "J": 1887,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 299,
+          "triples": 434923,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1364,
+            1633,
+            1965
+          ]
+        },
+        {
+          "J": 2037,
+          "score": 88,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 5,
+          "triples": 6152,
+          "info": [
+            1,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1362,
+            1787
+          ]
+        },
+        {
+          "J": 767,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 14,
+          "triples": 15969,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "rows": [
+            1045,
+            1382,
+            1631
+          ]
+        },
+        {
+          "J": 1279,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 15,
+          "triples": 22016,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rows": [
+            1301,
+            1627,
+            1974
+          ]
+        },
+        {
+          "J": 1727,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 160,
+          "triples": 309575,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            1207,
+            1528
+          ]
+        },
+        {
+          "J": 1775,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 12,
+          "triples": 19953,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1384,
+            1423
+          ]
+        },
+        {
+          "J": 1787,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 10,
+          "triples": 11293,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            1756,
+            1981
+          ]
+        },
+        {
+          "J": 1790,
+          "score": 90,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2831,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            1614,
+            2042
+          ]
+        },
+        {
+          "J": 511,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 22,
+          "triples": 25829,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "rows": [
+            1109,
+            1459,
+            1918
+          ]
+        },
+        {
+          "J": 1911,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 38,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1125,
+            1318
+          ]
+        },
+        {
+          "J": 1917,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 471,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1317,
+            1939
+          ]
+        },
+        {
+          "J": 1967,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 13,
+          "triples": 24652,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1362,
+            1636
+          ]
+        },
+        {
+          "J": 2007,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 3,
+          "triples": 2549,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1124,
+            1426
+          ]
+        },
+        {
+          "J": 2042,
+          "score": 91,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 81,
+          "triples": 116789,
+          "info": [
+            2,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1109,
+            361,
+            1522
+          ]
+        },
+        {
+          "J": 991,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 180,
+          "triples": 217871,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            367,
+            1662
+          ]
+        },
+        {
+          "J": 1021,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 392,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1605,
+            2034
+          ]
+        },
+        {
+          "J": 1503,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 12,
+          "triples": 19298,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            341,
+            1434,
+            1784
+          ]
+        },
+        {
+          "J": 1533,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 350,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1746,
+            1958
+          ]
+        },
+        {
+          "J": 1951,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 333,
+          "triples": 565258,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1361,
+            1637,
+            2004
+          ]
+        },
+        {
+          "J": 1999,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 143,
+          "triples": 172935,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1349,
+            1181,
+            1703
+          ]
+        },
+        {
+          "J": 2041,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 43,
+          "triples": 61441,
+          "info": [
+            1,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            1301,
+            346,
+            1652
+          ]
+        },
+        {
+          "J": 2044,
+          "score": 93,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 271,
+          "info": [
+            4,
+            8,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1362,
+            1733
+          ]
+        },
+        {
+          "J": 895,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 91,
+          "triples": 87546,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "rows": [
+            1045,
+            342,
+            1447
+          ]
+        },
+        {
+          "J": 1007,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 636,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1109,
+            326,
+            1916
+          ]
+        },
+        {
+          "J": 1015,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 352,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1601,
+            1975
+          ]
+        },
+        {
+          "J": 1022,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1576,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1301,
+            1607,
+            2001
+          ]
+        },
+        {
+          "J": 1407,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 52,
+          "triples": 74360,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            341,
+            1386,
+            1106
+          ]
+        },
+        {
+          "J": 1471,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 122,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1109,
+            338,
+            1384
+          ]
+        },
+        {
+          "J": 1527,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 4,
+          "triples": 5042,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1616,
+            1947
+          ]
+        },
+        {
+          "J": 1531,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 308,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1349,
+            1558,
+            1886
+          ]
+        },
+        {
+          "J": 1855,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 428,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            277,
+            1110,
+            1502
+          ]
+        },
+        {
+          "J": 1903,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 8,
+          "triples": 9714,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1370,
+            1335
+          ]
+        },
+        {
+          "J": 2014,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 788,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1110,
+            1930
+          ]
+        },
+        {
+          "J": 2029,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 398,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1302,
+            1528
+          ]
+        },
+        {
+          "J": 2035,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1538,
+          "info": [
+            1,
+            2,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1110,
+            1442
+          ]
+        },
+        {
+          "J": 2038,
+          "score": 94,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1583,
+          "info": [
+            2,
+            4,
+            16
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1129,
+            1496
+          ]
+        },
+        {
+          "J": 959,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 164,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1045,
+            338,
+            1451
+          ]
+        },
+        {
+          "J": 1019,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 291,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "rows": [
+            1300,
+            1601,
+            1894
+          ]
+        },
+        {
+          "J": 1519,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 145,
+          "triples": 233646,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1365,
+            331,
+            1468
+          ]
+        },
+        {
+          "J": 1534,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 401,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "rows": [
+            1301,
+            1606,
+            2042
+          ]
+        },
+        {
+          "J": 1979,
+          "score": 95,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 344,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1755
+          ]
+        },
+        {
+          "J": 1915,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 189,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            340,
+            1125,
+            1471
+          ]
+        },
+        {
+          "J": 1918,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 339,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1094,
+            1715
+          ]
+        },
+        {
+          "J": 1975,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 469,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1573
+          ]
+        },
+        {
+          "J": 2023,
+          "score": 97,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 335,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1108,
+            1318
+          ]
+        },
+        {
+          "J": 1982,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 14,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            337,
+            1093,
+            1322
+          ]
+        },
+        {
+          "J": 2027,
+          "score": 98,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 432,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            325,
+            1108,
+            1635
+          ]
+        },
+        {
+          "J": 2013,
+          "score": 99,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 447,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1129,
+            1459
+          ]
+        },
+        {
+          "J": 1981,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 162,
+          "info": [
+            1,
+            4,
+            8
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1114,
+            1507
+          ]
+        },
+        {
+          "J": 2011,
+          "score": 103,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 461,
+          "info": [
+            1,
+            2,
+            8
+          ],
+          "parity": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1112,
+            1478
+          ]
+        },
+        {
+          "J": 2030,
+          "score": 104,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 1,
+          "triples": 533,
+          "info": [
+            2,
+            4,
+            8
+          ],
+          "parity": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1127,
+            1755
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "F": {
+        "A": [
+          0,
+          7,
+          25,
+          30
+        ],
+        "B": [
+          0,
+          11,
+          22,
+          29
+        ],
+        "C": [
+          1,
+          14,
+          20
+        ],
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          276,
+          255,
+          164,
+          55,
+          11,
+          1
+        ],
+        "survives": true
+      },
+      "results": [
+        {
+          "J": 1975,
+          "score": 76,
+          "status": "possible",
+          "infos": 1,
+          "pairs": 2,
+          "triples": 1261,
+          "info": [
+            1,
+            2,
+            4
+          ],
+          "parity": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rows": [
+            341,
+            1323,
+            1205
+          ]
+        },
+        {
+          "J": 959,
+          "score": 86,
+          "status": "excluded",
+          "infos": 84,
+          "pairs": 20268,
+          "triples": 27882792
+        }
+      ]
+    }
+  ]
+}
