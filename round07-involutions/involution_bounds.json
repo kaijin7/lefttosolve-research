@@ -1,0 +1,2263 @@
+{
+  "cases": 171,
+  "survivors": [
+    [
+      13,
+      12,
+      5,
+      14
+    ],
+    [
+      14,
+      10,
+      6,
+      13
+    ],
+    [
+      15,
+      8,
+      6,
+      13
+    ],
+    [
+      15,
+      8,
+      7,
+      12
+    ],
+    [
+      16,
+      6,
+      7,
+      12
+    ],
+    [
+      16,
+      6,
+      8,
+      11
+    ],
+    [
+      17,
+      4,
+      7,
+      12
+    ],
+    [
+      17,
+      4,
+      8,
+      11
+    ],
+    [
+      17,
+      4,
+      9,
+      10
+    ],
+    [
+      18,
+      2,
+      8,
+      11
+    ],
+    [
+      18,
+      2,
+      9,
+      10
+    ],
+    [
+      19,
+      0,
+      9,
+      10
+    ]
+  ],
+  "records": [
+    {
+      "c": 1,
+      "f": 36,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 1,
+      "f": 36,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 2,
+      "f": 34,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 3,
+      "f": 32,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 4,
+      "f": 30,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 5,
+      "f": 28,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 6,
+      "f": 26,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 7,
+      "f": 24,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 8,
+      "f": 22,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 9,
+      "f": 20,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 10,
+      "f": 18,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5",
+        "shorten moved pairs",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 11,
+      "f": 16,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 12,
+      "f": 14,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 5,
+      "kF": 14,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 13,
+      "f": 12,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 6,
+      "kF": 13,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 14,
+      "f": 10,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 6,
+      "kF": 13,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 7,
+      "kF": 12,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 15,
+      "f": 8,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 7,
+      "kF": 12,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 8,
+      "kF": 11,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 16,
+      "f": 6,
+      "r": 9,
+      "kF": 10,
+      "excluded": true,
+      "reasons": [
+        "image minimum distance 5"
+      ],
+      "shortening": null
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten moved pairs",
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 7,
+      "kF": 12,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 8,
+      "kF": 11,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 17,
+      "f": 4,
+      "r": 9,
+      "kF": 10,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        1
+      ]
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 8,
+      "kF": 11,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 18,
+      "f": 2,
+      "r": 9,
+      "kF": 10,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 1,
+      "kF": 18,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 2,
+      "kF": 17,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 3,
+      "kF": 16,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 4,
+      "kF": 15,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 5,
+      "kF": 14,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 6,
+      "kF": 13,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 7,
+      "kF": 12,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "weighted sphere packing",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 8,
+      "kF": 11,
+      "excluded": true,
+      "reasons": [
+        "shorten fixed positions",
+        "shortened weighted bounds"
+      ],
+      "shortening": [
+        0,
+        0
+      ]
+    },
+    {
+      "c": 19,
+      "f": 0,
+      "r": 9,
+      "kF": 10,
+      "excluded": false,
+      "reasons": [],
+      "shortening": null
+    }
+  ]
+}
