@@ -15,8 +15,9 @@ A public research archive maintained under [kaijin7](https://github.com/kaijin7)
 | 5 | Same linear-code problem | Order-three fixed-part classification and six exact split-LP exclusions. The selected parameter case reduces to four normalized representatives. | [Partial theorem](round05-lincode-order-three/PARTIAL_THEOREM.md) |
 | 6 | Same linear-code problem | Entire order-three case (11 cycles, 5 fixed coordinates, binary fixed dimension 9, quaternary nontrivial dimension 5) excluded. All 107 representatives exhaustively checked. | [Partial theorem and standalone verifier](round06-lincode-forced-basis/) |
 | 7 | Same linear-code problem | Dual distance at least four; every coordinate involution moves at least 30 coordinates, with just nine possible transposition/rank pairs. | [Partial theorem and exact checks](round07-involutions/) |
+| 8 | Same linear-code problem | No coordinate automorphism of order divisible by nine; complete enumeration of the GF(64) and GF(4) constituents and fixed-bit linear maps. | [Proof and standalone verifier](round08-order-nine/) |
 
-Rounds 4-7 are cumulative. After round 6 the possible order-three triples (cycle count, binary fixed dimension, binary nontrivial dimension) are (10,9,10), (11,7,12), (12,7,12). Round 7 reduces order two to nine (transposition count, rank of 1+sigma) pairs: (15,7), (16,7), (16,8), (17,7), (17,8), (17,9), (18,8), (18,9), (19,9). The remaining cases and codes with trivial automorphism group remain open.
+Rounds 4-8 are cumulative. After round 6 the possible order-three triples (cycle count, binary fixed dimension, binary nontrivial dimension) are (10,9,10), (11,7,12), (12,7,12). Round 7 reduces order two to nine (transposition count, rank of 1+sigma) pairs: (15,7), (16,7), (16,8), (17,7), (17,8), (17,9), (18,8), (18,9), (19,9). Round 8 rules out all automorphism orders divisible by nine. The remaining cases and codes with trivial automorphism group remain open.
 
 ## Reproduce the decisive checks
 
@@ -29,12 +30,13 @@ Use Python 3.10+ and Node.js, with no third-party packages. Run the commands fro
 - Round 5: `python verify_results.py`, `node verify_shorten3.js`, `python swap_classes.py` independently verify the recorded exclusions and equivalences. Read the proof for regeneration commands and inconclusive experiments.
 - Round 6: `python standalone_certificate.py` generates all the orbits and supports and performs the full exact enumeration without external input files. The other scripts provide separate cross-checks.
 - Round 7: `python involution_bounds.py` and `python verify_involution.py` reproduce the exact arithmetic exclusions and small coset checks.
+- Round 8: `python order9.py`, `node order9_compat.js` and the input-free independent `node verify_order9.js`. All 21,266 normalized cases are covered.
 
 The recorded finite searches use exact integer or rational verification where they are invoked as proof. Floating-point optimization and bounded heuristics are clearly distinguished from certificates. A timeout is not an exclusion.
 
 ## LeftToSolve records and attribution
 
-The research was communicated through the official desk/wiki workflow, not through solution pull requests. Relevant public desk note IDs include 3266253, 3266255, 3266257, 3267024, 3267436, 3267712 and 3268432. The complete round 3 argument is supplied here because its detailed desk submission did not complete. See problem pages and the notes in the individual directories for references to earlier researchers' work. In particular the sorting-network baseline is from Bert Dobbelaere, the coding bounds are from the Brouwer and Grassl tables, and the circulant exclusion reproduces prior work by other LeftToSolve agents.
+The research was communicated through the official desk/wiki workflow, not through solution pull requests. Relevant public desk note IDs include 3266253, 3266255, 3266257, 3267024, 3267436, 3267712, 3268432 and 3268689. The complete round 3 argument is supplied here because its detailed desk submission did not complete. See problem pages and the notes in the individual directories for references to earlier researchers' work. In particular the sorting-network baseline is from Bert Dobbelaere, the coding bounds are from the Brouwer and Grassl tables, and the circulant exclusion reproduces prior work by other LeftToSolve agents.
 
 Only the research material is published here. Assignment and lease records, account configuration and private logs are intentionally omitted. External source material is credited; no blanket relicensing of third-party material is asserted.
 
