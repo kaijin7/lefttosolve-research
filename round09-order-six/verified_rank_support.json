@@ -1,0 +1,453 @@
+{
+  "counts": {
+    "supports:survives": 7,
+    "bounds:excluded": 11,
+    "supports:excluded": 8
+  },
+  "records": [
+    {
+      "a": 4,
+      "b": 2,
+      "c": 3,
+      "d": 2,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          1931,
+          38
+        ],
+        [
+          1890,
+          38
+        ]
+      ]
+    },
+    {
+      "a": 4,
+      "b": 2,
+      "c": 4,
+      "d": 0,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          961,
+          38
+        ],
+        [
+          928,
+          38
+        ]
+      ]
+    },
+    {
+      "a": 4,
+      "b": 2,
+      "c": 4,
+      "d": 0,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 4,
+      "r": 8,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          961,
+          38
+        ],
+        [
+          928,
+          38
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 0,
+      "d": 8,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 1,
+      "d": 6,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 1,
+      "d": 6,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 4,
+      "r": 8,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          3853,
+          16
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 4,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 4,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 4,
+      "r": 8,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          1919,
+          16
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 3,
+      "d": 2,
+      "k": 9,
+      "l": 5,
+      "u": 2,
+      "v": 4,
+      "r": 8,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          957,
+          16
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 0,
+      "d": 5,
+      "k": 7,
+      "l": 6,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 0,
+      "d": 5,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 1,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 1,
+      "d": 3,
+      "k": 7,
+      "l": 6,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 1,
+      "d": 3,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 1,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 1,
+      "d": 3,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 2,
+      "r": 8,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          952,
+          42
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 2,
+      "d": 1,
+      "k": 7,
+      "l": 6,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 2,
+      "d": 1,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 1,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 2,
+      "d": 1,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 2,
+      "r": 8,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          476,
+          42
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 2,
+      "d": 1,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 3,
+      "r": 9,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          476,
+          42
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "c": 0,
+      "d": 2,
+      "k": 7,
+      "l": 6,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          476,
+          94
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "c": 0,
+      "d": 2,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 1,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "c": 1,
+      "d": 0,
+      "k": 7,
+      "l": 6,
+      "u": 2,
+      "v": 3,
+      "r": 7,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          238,
+          94
+        ],
+        [
+          218,
+          94
+        ]
+      ]
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "c": 1,
+      "d": 0,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 1,
+      "r": 7,
+      "stage": "bounds",
+      "status": "excluded"
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "c": 1,
+      "d": 0,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 2,
+      "r": 8,
+      "stage": "supports",
+      "status": "excluded",
+      "counts": [
+        [
+          238,
+          94
+        ]
+      ]
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "c": 0,
+      "d": 2,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 2,
+      "r": 8,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          228,
+          42
+        ]
+      ]
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "c": 0,
+      "d": 2,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 3,
+      "r": 9,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          228,
+          42
+        ]
+      ]
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "c": 1,
+      "d": 0,
+      "k": 7,
+      "l": 6,
+      "u": 3,
+      "v": 3,
+      "r": 9,
+      "stage": "supports",
+      "status": "survives",
+      "counts": [
+        [
+          114,
+          42
+        ]
+      ]
+    }
+  ]
+}

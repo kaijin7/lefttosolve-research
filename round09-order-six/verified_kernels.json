@@ -1,0 +1,74 @@
+[
+  {
+    "params": [
+      4,
+      2,
+      3,
+      2,
+      9,
+      5,
+      2,
+      3
+    ],
+    "image": 6,
+    "kernel": 510,
+    "profiles": 3,
+    "shortPass": 1,
+    "exactPass": 0,
+    "trials": 1059956
+  },
+  {
+    "params": [
+      4,
+      2,
+      4,
+      0,
+      9,
+      5,
+      2,
+      3
+    ],
+    "image": 6,
+    "kernel": 510,
+    "profiles": 3,
+    "shortPass": 1,
+    "exactPass": 0,
+    "trials": 7554
+  },
+  {
+    "params": [
+      4,
+      2,
+      4,
+      0,
+      9,
+      5,
+      2,
+      4
+    ],
+    "image": 6,
+    "kernel": 510,
+    "profiles": 3,
+    "shortPass": 1,
+    "exactPass": 0,
+    "trials": 78792
+  },
+  {
+    "params": [
+      5,
+      2,
+      1,
+      0,
+      7,
+      6,
+      2,
+      3
+    ],
+    "image": 114,
+    "kernel": 660858,
+    "profiles": 1518,
+    "shortPass": 0,
+    "exactPass": 0,
+    "trials": 0
+  }
+]
