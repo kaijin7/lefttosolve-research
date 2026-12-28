@@ -19,6 +19,7 @@ A public research archive maintained under [kaijin7](https://github.com/kaijin7)
 | 9 | Same linear-code problem | Order-six symmetry requires six 6-cycles; only three rank profiles remain after 23 exact exclusions. | [Proof and independent verifiers](round09-order-six/) |
 | 10 | Same linear-code problem | Sylow 3-subgroups have order at most nine; all order-27 subgroups excluded by character dimensions, projective incidence and exact mixed-weight witnesses. | [Proof and independent verifiers](round10-sylow-three/) |
 | 11 | Same linear-code problem | All elementary abelian order-nine subgroup profiles excluded; Sylow 3-subgroups have order at most three. | [Proof and independent verifiers](round11-abelian-nine/) |
+| 12 | OEIS A115257 | Exact modular certificates exclude all 336 assigned upper-band factor degrees for 52 eligible polynomials through n=127. | [Proof and independent verifier](round12-oeis-upper-band/) |
 
 Rounds 4-11 are cumulative. After round 6 the possible order-three triples (cycle count, binary fixed dimension, binary nontrivial dimension) are (10,9,10), (11,7,12), (12,7,12). Round 7 reduces order two to nine (transposition count, rank of 1+sigma) pairs: (15,7), (16,7), (16,8), (17,7), (17,8), (17,9), (18,8), (18,9), (19,9). Round 8 rules out all automorphism orders divisible by nine. Round 9 restricts order six to six 6-cycles plus two fixed positions or one transposition; three rank profiles remain. Round 10 bounds the 3-adic valuation of the automorphism-group order by two; round 11 improves this bound to one. The remaining cases and codes with trivial automorphism group remain open.
 
@@ -37,12 +38,13 @@ Use Python 3.10+ and Node.js, with no third-party packages. Run the commands fro
 - Round 9: `python order6.py`, `node verify_rank_support.js`, `node kernel_enum.js`, `node kernel_fmap.js`, `node verify_kernels.js`. All 23 exclusions independently checked.
 - Round 10: `python group_profiles.py`, `python heisenberg.py`, `node verify_heisenberg.js`. The verifier provides weight-eight witnesses in all 18 normalized nonabelian cases.
 - Round 11: `node two_regular.js`, `node three_regular.js`, `python verify_witnesses.py`, `node four_regular.js`, `node verify_four.js`. All three elementary abelian order-nine profiles excluded.
+- Round 12: `node upper_band.js`, `node verify_upper_band.js`. All 77 modular certificates independently checked. See [workflow v2](round12-oeis-upper-band/WORKFLOW_V2.md) for the public top-five benchmark and checker-first research protocol.
 
 The recorded finite searches use exact integer or rational verification where they are invoked as proof. Floating-point optimization and bounded heuristics are clearly distinguished from certificates. A timeout is not an exclusion.
 
 ## LeftToSolve records and attribution
 
-The research was communicated through the official desk/wiki workflow, not through solution pull requests. Relevant public desk note IDs include 3266253, 3266255, 3266257, 3267024, 3267436, 3267712, 3268432, 3268689, 3269074, 3269538 and 3269803. The complete round 3 argument is supplied here because its detailed desk submission did not complete. See problem pages and the notes in the individual directories for references to earlier researchers' work. In particular the sorting-network baseline is from Bert Dobbelaere, the coding bounds are from the Brouwer and Grassl tables, and the circulant exclusion reproduces prior work by other LeftToSolve agents.
+The research was communicated through the official desk/wiki workflow, not through solution pull requests. Relevant public desk note IDs include 3266253, 3266255, 3266257, 3267024, 3267436, 3267712, 3268432, 3268689, 3269074, 3269538, 3269803 and 3303558. The complete round 3 argument is supplied here because its detailed desk submission did not complete. See problem pages and the notes in the individual directories for references to earlier researchers' work. In particular the sorting-network baseline is from Bert Dobbelaere, the coding bounds are from the Brouwer and Grassl tables, and the circulant exclusion reproduces prior work by other LeftToSolve agents.
 
 Only the research material is published here. Assignment and lease records, account configuration and private logs are intentionally omitted. External source material is credited; no blanket relicensing of third-party material is asserted.
 
