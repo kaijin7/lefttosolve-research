@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "pairs": 140,
+    "triples": 22986,
+    "passTriples": 6480,
+    "quadruples": 980748,
+    "pureE": 0
+  },
+  "unknown": false,
+  "codes": 279,
+  "normalized": 15
+}

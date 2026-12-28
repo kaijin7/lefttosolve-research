@@ -1,0 +1,13 @@
+{
+  "norm": 15,
+  "counts": {
+    "pairs": 140,
+    "triples": 22986,
+    "passTriples": 6480,
+    "quadruples": 980748,
+    "pureE": 0,
+    "fixedPass": 0
+  },
+  "unknown": false,
+  "surv": []
+}

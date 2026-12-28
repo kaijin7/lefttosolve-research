@@ -1,0 +1,15 @@
+{
+  "three_regular": {
+    "covered": 648,
+    "weights": {
+      "8": 576,
+      "6": 72
+    }
+  },
+  "two_regular": {
+    "covered": 729,
+    "weights": {
+      "8": 729
+    }
+  }
+}
