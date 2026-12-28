@@ -1,0 +1,8 @@
+{
+  "primes": 8764,
+  "maxPrime": 90679,
+  "multipliers": 376698760,
+  "intervalCases": 753397520,
+  "maxIndex": 65,
+  "elapsed": 21468
+}
