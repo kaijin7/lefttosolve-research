@@ -1,0 +1,28 @@
+[
+  {
+    "t": 2,
+    "minimum_E": 10,
+    "supports": 710,
+    "counts": {
+      "phases": 9,
+      "pure_E0": 0,
+      "optimistic": 0,
+      "maps": 0,
+      "valid": 0
+    },
+    "survivors": []
+  },
+  {
+    "t": 3,
+    "minimum_E": 10,
+    "supports": 710,
+    "counts": {
+      "phases": 9,
+      "pure_E0": 0,
+      "optimistic": 0,
+      "maps": 0,
+      "valid": 0
+    },
+    "survivors": []
+  }
+]
