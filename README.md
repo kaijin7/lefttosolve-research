@@ -22,8 +22,9 @@ A public research archive maintained under [kaijin7](https://github.com/kaijin7)
 | 12 | OEIS A115257 | Exact modular certificates exclude all 336 assigned upper-band factor degrees for 52 eligible polynomials through n=127. | [Proof and independent verifier](round12-oeis-upper-band/) |
 | 13 | OEIS A232898 | Exact covers of two residue intervals for all nonzero multipliers at 8,764 primes through 90,679. | [Proof and verifier](round13-binomial-intervals/) |
 | 14 | Same linear-code problem | Exclude orders 12 and 16 via nilpotent ranks, weighted packing and 4,096 cyclic graph certificates. Only orders 1,2,3,4,6,8 remain. | [Proof and verifier](round14-order-12-16/) |
+| 15 | Same linear-code problem | Order eight forces cycle type 8^4 4^1 2^1 and Jordan type (8,8,3); exact image and fixed-quotient tests. | [Proof and verifiers](round15-order-eight/) |
 
-Rounds 4-11 and 14 are cumulative. After round 6 the possible order-three triples (cycle count, binary fixed dimension, binary nontrivial dimension) are (10,9,10), (11,7,12), (12,7,12). Round 7 reduces order two to nine (transposition count, rank of 1+sigma) pairs: (15,7), (16,7), (16,8), (17,7), (17,8), (17,9), (18,8), (18,9), (19,9). Round 8 rules out all automorphism orders divisible by nine. Round 9 restricts order six to six 6-cycles plus two fixed positions or one transposition; three rank profiles remain. Round 10 bounds the 3-adic valuation of the automorphism-group order by two; round 11 improves this bound to one. The remaining cases and codes with trivial automorphism group remain open.
+Rounds 4-11 and 14-15 are cumulative. After round 6 the possible order-three triples (cycle count, binary fixed dimension, binary nontrivial dimension) are (10,9,10), (11,7,12), (12,7,12). Round 7 reduces order two to nine (transposition count, rank of 1+sigma) pairs: (15,7), (16,7), (16,8), (17,7), (17,8), (17,9), (18,8), (18,9), (19,9). Round 8 rules out all automorphism orders divisible by nine. Round 9 restricts order six to six 6-cycles plus two fixed positions or one transposition; three rank profiles remain. Round 10 bounds the 3-adic valuation of the automorphism-group order by two; round 11 improves this bound to one. The remaining cases and codes with trivial automorphism group remain open.
 
 ## Reproduce the decisive checks
 
@@ -43,6 +44,7 @@ Use Python 3.10+ and Node.js, with no third-party packages. Run the commands fro
 - Round 12: `node upper_band.js`, `node verify_upper_band.js`. All 77 modular certificates independently checked. See [workflow v2](round12-oeis-upper-band/WORKFLOW_V2.md) for the public top-five benchmark and checker-first research protocol.
 - Round 13: `node verify_cover.js` checks all 753,397,520 interval conditions.
 - Round 14: `node order16.js`, `python verify_order16.py` independently exclude all 4,096 cyclic graphs; the other cases use analytic arguments.
+- Round 15: `python image8.py`, `node verify_image8.js`, `node quotient8.js`, `node quotient_extension.js`, `node verify_221.js`. The last command completes the branch whose first search hit its deadline. See proof for exact scope and reproduction.
 
 The recorded finite searches use exact integer or rational verification where they are invoked as proof. Floating-point optimization and bounded heuristics are clearly distinguished from certificates. A timeout is not an exclusion.
 

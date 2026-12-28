@@ -1,0 +1,50 @@
+[
+  {
+    "lengths": [
+      4,
+      4
+    ],
+    "total": 65536,
+    "good": 1280,
+    "distinct": 1280
+  },
+  {
+    "lengths": [
+      4,
+      3
+    ],
+    "total": 32768,
+    "good": 3328,
+    "distinct": 3328
+  },
+  {
+    "lengths": [
+      4,
+      2,
+      1
+    ],
+    "total": 8192,
+    "good": 0,
+    "distinct": 0
+  },
+  {
+    "lengths": [
+      3,
+      3,
+      1
+    ],
+    "total": 2048,
+    "good": 0,
+    "distinct": 0
+  },
+  {
+    "lengths": [
+      3,
+      2,
+      2
+    ],
+    "total": 512,
+    "good": 0,
+    "distinct": 0
+  }
+]

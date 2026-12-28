@@ -1,0 +1,420 @@
+[
+  {
+    "lengths": [
+      4,
+      4
+    ],
+    "L": [
+      3
+    ],
+    "stats": [
+      {
+        "part": [
+          4,
+          2
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 96,
+        "passCodes": 1280,
+        "checks": 96,
+        "unknown": false
+      },
+      {
+        "part": [
+          4,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          2
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      }
+    ]
+  },
+  {
+    "lengths": [
+      4,
+      4
+    ],
+    "L": [
+      2,
+      1
+    ],
+    "stats": [
+      {
+        "part": [
+          4,
+          2
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 12288,
+        "unknown": false
+      },
+      {
+        "part": [
+          4,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 18432,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          2
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 79872,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 110592,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 27648,
+        "unknown": false
+      },
+      {
+        "part": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 96,
+        "covered": 1280,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      }
+    ]
+  },
+  {
+    "lengths": [
+      4,
+      3
+    ],
+    "L": [
+      4,
+      1
+    ],
+    "stats": [
+      {
+        "part": [
+          4,
+          2
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 279040,
+        "unknown": false
+      },
+      {
+        "part": [
+          4,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 481280,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          2
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      }
+    ]
+  },
+  {
+    "lengths": [
+      4,
+      3
+    ],
+    "L": [
+      3,
+      1,
+      1
+    ],
+    "stats": [
+      {
+        "part": [
+          4,
+          2
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 2822912,
+        "unknown": false
+      },
+      {
+        "part": [
+          4,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 11269376,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          2
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      },
+      {
+        "part": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 0,
+        "unknown": false
+      }
+    ]
+  },
+  {
+    "lengths": [
+      4,
+      3
+    ],
+    "L": [
+      2,
+      2,
+      1
+    ],
+    "stats": [
+      {
+        "part": [
+          4,
+          2
+        ],
+        "groups": 688,
+        "covered": 3328,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 6644032,
+        "unknown": false
+      },
+      {
+        "part": [
+          4,
+          1,
+          1
+        ],
+        "groups": 112,
+        "covered": 640,
+        "passGroups": 0,
+        "passCodes": 0,
+        "checks": 349676,
+        "unknown": true
+      }
+    ]
+  }
+]
